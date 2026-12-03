@@ -1,5 +1,8 @@
 # Main iOS App Repository
 
+## Disclaimer
+This is not a full repository, only purposed for demonstration of Clean Architecture and the starting setups
+
 ## Setup Tools & Framework
 This project will use several tools that are expected to solve problems that arise in the future
 
