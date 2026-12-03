@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "greetingBackgroundPhoto.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

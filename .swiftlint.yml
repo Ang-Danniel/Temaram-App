@@ -1,0 +1,6 @@
+included:
+  - ios-main-appTests
+  - ios-main-app
+
+disabled_rules:
+  - todo

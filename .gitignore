@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Ruby / Bundler (Gemfile.lock is committed on purpose)
+.bundle/
+vendor/bundle/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/test_output/
+fastlane/screenshots/
+
+# Signing assets & secrets
+*.p8
+*.p12
+*.mobileprovision
+*.cer
+.env
+.env.*

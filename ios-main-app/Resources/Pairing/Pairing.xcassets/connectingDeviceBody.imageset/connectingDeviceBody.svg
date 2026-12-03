@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="200" height="88" viewBox="0 0 200 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Union">
+<path d="M200 74.9912H199.994C199.792 82.2101 193.876 88 186.608 88H13.3916C6.12373 88 0.208346 82.2101 0.00585938 74.9912H0V0H200V74.9912Z" fill="#1E242B"/>
+<mask id="stroke0_0_25" fill="white">
+<path d="M200 74.9912H199.994C199.792 82.2101 193.876 88 186.608 88H13.3916C6.12373 88 0.208346 82.2101 0.00585938 74.9912H0V0H200V74.9912Z"/>
+</mask>
+<path d="M200 74.9912H199.994C199.792 82.2101 193.876 88 186.608 88H13.3916C6.12373 88 0.208346 82.2101 0.00585938 74.9912H0V0H200V74.9912Z" stroke-width="4" stroke="white" mask="url(#stroke0_0_25)"/>
+</g>
+</svg>
