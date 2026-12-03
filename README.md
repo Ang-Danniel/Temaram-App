@@ -4,6 +4,10 @@
 This is not a full repository, only purposed for demonstration of Clean Architecture and the starting setups
 Beta Testing here: [Testflight Here](https://testflight.apple.com/join/dyy841pX)
 
+## Preview
+<img width="3840" height="2160" alt="Slide 16_9 - 4" src="https://github.com/user-attachments/assets/88230e52-857b-4c86-b259-ca7af864d7d4" />
+
+
 ## Setup Tools & Framework
 This project will use several tools that are expected to solve problems that arise in the future
 
