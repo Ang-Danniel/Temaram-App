@@ -2,6 +2,7 @@
 
 ## Disclaimer
 This is not a full repository, only purposed for demonstration of Clean Architecture and the starting setups
+Beta Testing here: [Testflight Here](https://testflight.apple.com/join/dyy841pX)
 
 ## Setup Tools & Framework
 This project will use several tools that are expected to solve problems that arise in the future
